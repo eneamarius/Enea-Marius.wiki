@@ -1,0 +1,2 @@
+In 19th of January 2004 I was publishing my first book, the roman "The brocken mirror"(Oglinda sparta) to the Editure Nerea Mia Napocae from Cluj-Napoca, Romania.
+In 24th of february 2004 I was publishing my second book, the novel "Veruska"(verusca) to the Editure Nerea Mia Napocae from Cluj-Napoca, Romania.
